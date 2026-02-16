@@ -5,9 +5,9 @@ function Navbar({ theme, toggleTheme }) {
     <nav className="navbar">
       <div className="navbar-content">
         <div className="navbar-title">The Flag App</div>
-        <img 
-          src="/assets/techover-logo.png" 
-          alt="Techover logo" 
+        <img
+          src={theme === 'dark' ? '/assets/techover-logo.png' : '/assets/techover-logo-dark.png'}
+          alt="Techover logo"
           className="navbar-logo"
         />
         <button className="theme-toggle" onClick={toggleTheme}>
